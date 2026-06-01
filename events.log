@@ -1,2 +1,7 @@
 {"id": "b026d8e7-5652-4d50-b777-dd788c62eb60", "createdAt": "2026-05-29T18:07:27.530192+00:00", "type": "user_signup", "email": "tofunmi@test.com"}
 {"id": "9669d3df-b306-4f4d-a5d2-c1453a773b6b", "createdAt": "2026-05-29T18:15:09.573810+00:00", "type": "user_login", "email": "tofunmi@test.com"}
+{"id": "2ee5bf60-3ac4-4ff3-9178-f84ff1abcf3b", "createdAt": "2026-05-31T14:11:05.638134+00:00", "type": "user_forgot_password", "email": "tofunmi@test.com"}
+{"id": "4aff8ff2-3648-4c8d-9f19-1f39ac27185a", "createdAt": "2026-05-31T14:13:57.116430+00:00", "type": "user_signup", "email": "tofunmi@test.com"}
+{"id": "cb6433c9-aaa7-4cf0-b368-f518c2071c76", "createdAt": "2026-05-31T14:15:56.314779+00:00", "type": "user_login", "email": "tofunmi@test.com"}
+{"id": "d2955b22-3aa9-4690-b0db-2dc84bb74093", "createdAt": "2026-05-31T14:17:43.347941+00:00", "type": "user_create_task", "email": "tofunmi@test.com"}
+{"id": "90bff1ef-40ef-4f0b-94ad-e6dd774e5dd7", "createdAt": "2026-05-31T14:19:06.328922+00:00", "type": "user_update_task", "email": "tofunmi@test.com"}
